@@ -29,9 +29,3 @@ Lilia is a dynamic roleplay gamemode framework for [Garry's Mod](https://gmod.fa
 - **Distinct Voice Tones**: Assign unique voice tones to characters for in-game voice communication, enriching roleplay interactions.
 
 - **Guided Recovery**: Transform server crashes from confusion to clarity with Lilia's crash screen, offering context amidst uncertainty.
-
-## Welcome to Lilia's Realm
-
-Experience the enchantment of Lilia's boundless possibilities, where roleplay thrives, creativity flourishes, and innovation unfolds. Embark on a journey of immersive storytelling within Garry's Mod like never before.
-
-Explore Lilia – where imagination becomes reality and your roleplay aspirations find their ultimate canvas.
