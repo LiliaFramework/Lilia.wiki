@@ -9,7 +9,7 @@ Before you begin, make sure you have the following:
 - A working Garry's Mod server.
 - Basic knowledge of Garry's Mod server administration.
 - An understanding of how to use the command line.
-- An Admin Menu.
+- An Admin Menu (we recommend SAM or Serverguard)
 
 ## Step 1: Setting Up Your Garry's Mod Server
 
@@ -18,7 +18,7 @@ If you haven't already, set up your Garry's Mod server and ensure it's running w
 ## Step 2: Downloading Lilia
 
 1. Visit the Lilia GitHub repository: [Lilia GitHub Repo](https://github.com/bleonheart/Lilia).
-2. Pick the branch you wish to use.
+2. Pick the branch you wish to use. We recommend 2.0.
 3. Click on the green "Code" button and select "Download ZIP."
 4. Save the ZIP file to a location on your computer.
 
