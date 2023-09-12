@@ -30,4 +30,9 @@ Lilia is a dynamic roleplay gamemode framework for [Garry's Mod](https://gmod.fa
 
 - **Guided Recovery**: Transform server crashes from confusion to clarity with Lilia's crash screen, offering context amidst uncertainty.
 
-- **CAMI Integration**: Lilia is compatible with CAMI, allowing for in-game permission configurations. This integration simplifies the management of permissions within the game..
+- **CAMI Integration**: Lilia is compatible with CAMI, allowing for in-game permission configurations. This integration simplifies the management of permissions within the game.
+
+- **Custom UI Options**: Lilia offers a new and customizable user interface, allowing you to tailor the in-game interface to your preferences and style.
+
+
+
