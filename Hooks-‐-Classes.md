@@ -13,7 +13,24 @@ Return true if the player is allowed to switch to this class
 ### EXAMPLE USAGE
 ```lua
 function CLASS:onCanBe(client)
-    return client:IsAdmin() -- only admins allowed in this class!
+    return client:IsAdmin() or client:getChar():hasFlags("Z") -- Only admins or people with the Z flag are allowed in this class!
+end
+```
+
+## CLASS:onSpawn(client)
+Called when a character has spawned in this class.
+
+### Parameters
+**client** - Player who has spawned in this class.
+
+### Functionality 
+Allows you to run certain events on Spawn.
+
+### EXAMPLE USAGE
+```lua
+function CLASS:onSpawn(client)
+    client:SetMaxHealth(500) -- Sets your Max Health to 500
+    client:SetHealth(500) -- Subsequently sets your Health to 500
 end
 ```
 
@@ -50,22 +67,3 @@ function CLASS:onLeave(client)
     hook.Run("PlayerLoadout", client) -- Runs the PlayerLoadout Hook
 end
 ```
-
-## CLASS:onLeave(client)
-Called when a character has left this class and has joined a different one.
-
-### Parameters
-**client** - Player who has left the class.
-
-### Functionality 
-Allows you to run certain events on Class Leave.
-
-### EXAMPLE USAGE
-```lua
-function CLASS:onLeave(client)
-    client:SetWalkSpeed(lia.config.WalkSpeed) -- Resets your WalkedSpeed to Lilia Default
-    client:SetRunSpeed(lia.config.RunSpeed) -- Resets your RunSpeed to Lilia Default
-    hook.Run("PlayerLoadout", client) -- Runs the PlayerLoadout Hook
-end
-```
-
