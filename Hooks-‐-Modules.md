@@ -1,6 +1,3 @@
-# Modules
-# Factions
-# Classes
 ## CLASS:onCanBe(client)
 Whether or not a player can switch to this class.
 
