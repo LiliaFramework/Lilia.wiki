@@ -1,38 +1,47 @@
-# Lilia: Elevate Your Garry's Mod Roleplay
+## **Key Features That Distinguish Lilia From Other Frameworks:**
 
-Lilia is a dynamic roleplay gamemode framework for [Garry's Mod](https://gmod.facepunch.com/), derived from [NutScript 1.2.3](https://github.com/NutScript/NutScript). It's designed to offer a stable, feature-rich, and open-source platform, enabling game developers to focus on crafting captivating gameplay.
+- **Enhanced Performance:** Lilia prioritizes smooth gaming experiences on both the client and server, minimizing disruptions.
 
-## Features That Define Lilia
+- **CAMI Integration:** Lilia seamlessly integrates with CAMI for in-game permission management, simplifying the process.
 
-- **Enhanced Performance**: Experience seamless gaming on both client and server, as Lilia optimizes performance for a smoother immersive experience.
+- **Large Amounts of Free Content:** Lilia offers a generous amount of free in-game content.
 
-- **User-Friendly Installation**: From novices to seasoned administrators, Lilia's straightforward installation process accommodates all skill levels.
+- **Heavy Customization at Ease:** Customize your gaming experience easily with Lilia's user-friendly options.
 
-- **Responsive Support**: Navigate challenges with confidence, backed by Lilia's dedicated Discord support system, ready to assist when needed.
+- **Well Documented Wiki:** Access comprehensive documentation for all your gaming needs.
 
-- **Limitless Customization**: Shape your virtual realm to perfection with extensive customization options, ensuring your unique vision becomes reality.
+## **Extensive List of Features:**
 
-- **Comprehensive Enhancements**: Empower players and administrators alike with anti-exploit features, quality of life improvements, and immersive roleplay enhancements.
+- **Main Menu Variants:** Choose from slick or fancy variants, complete with images and effects.
 
-- **Community-Driven Evolution**: As an open-source framework, Lilia thrives on the contributions of its vibrant community, creating an evolving and enriching experience.
+- **Character System:** Create characters with their own inventories and stats for immersive gameplay.
 
-- **Safeguarding Integrity**: Utilize the built-in blacklisting functionality by STEAMID and IP Address, fostering a secure and enjoyable environment.
+- **Anti Exploiters:** Guard your game against exploits.
 
-- **Meticulous Map Cleanup**: Elevate your gaming environment with Lilia's map cleaning tools, ensuring an uncluttered and immersive space.
+- **Anti Hack Protection:** Ensure a hack-free gaming environment.
 
-- **Character Customization**: Immerse yourself deeper in roleplay with the bodygroup closet feature, enabling personalized character appearance.
+- **BodyGroup Closet:** Customize character outfits to your liking.
 
-- **Version Tracking**: Stay current with Lilia's gamemode version displayer, ensuring alignment with the latest developments.
+- **Development HUD:** Gain insights into the game's behind-the-scenes workings.
 
-- **Embrace Realism**: Embody consequences with weapon loss on player death, fostering strategic engagement and immersion.
+- **Sub-Classes & Factions:** Dive into sub-classes and faction-based gameplay.
 
-- **Distinct Voice Tones**: Assign unique voice tones to characters for in-game voice communication, enriching roleplay interactions.
+- **Player Blacklister:** Control who enters your game.
 
-- **Guided Recovery**: Transform server crashes from confusion to clarity with Lilia's crash screen, offering context amidst uncertainty.
+- **Optional Whitelist System:** Manage access with ease.
 
-- **CAMI Integration**: Lilia is compatible with CAMI, allowing for in-game permission configurations. This integration simplifies the management of permissions within the game.
+- **Spawn Menu Items:** Enhance your gaming experience with useful items.
 
-- **Custom UI Options**: Lilia offers a new and customizable user interface, allowing you to tailor the in-game interface to your preferences and style.
+- **Recognition System:** Keep things interesting with characters you don't always recognize.
 
+- **NPC Vendors:** Shop in-game with NPC vendors.
 
+- **Performance Tweaks:** Enjoy optimized game performance.
 
+- **Easy Config:** Adjust settings effortlessly.
+
+- **Item Creation:** Create a wide range of items, from weapons to droppable entities, and outfits that can change character models and much more.
+
+- **Tons of Commands:** Manage every aspect of your game with a plethora of commands, all limited by CAMI for perfect management.
+
+- **Extensive Documentation:** Access detailed guides for all aspects of the game.
