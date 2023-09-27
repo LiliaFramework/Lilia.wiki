@@ -1,4 +1,4 @@
-**Library Quick Access** 
+**Wiki Quick Access** 
 ***
 
 ## Core
