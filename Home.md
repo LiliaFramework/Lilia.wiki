@@ -6,6 +6,11 @@
 
 [Lilia Features](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Lilia-Features)
 
+[Class Structure](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Class-Structure)
+
+[Faction Structure](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Faction-Structure)
+
+[Item Structure](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Item-Structure)
 ***
 
 ## Classes
