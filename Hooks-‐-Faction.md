@@ -60,6 +60,7 @@ end
 ```
 ***
 
+
 ## FACTION:onTransferred(character)
 Called when a player's character has been transferred to this faction.
 
@@ -72,139 +73,7 @@ Allows you to run functions on faction transfer
 ### EXAMPLE USAGE
 ```lua
 function FACTION:onTransferred(character)
-    character:setModel(self.Model) -- Sets your model as your FACTION.Model
+    character:setModel(table.Random(FACTION.models)) -- Sets your model as your FACTION.Model
 end
 ```
 ***
-
-## FACTION:ddsadsfad(client)
-
-### Parameters
-**client** - Client to get the default name for
-
-### Returns 
-**String** 
-
-### Functionality 
-«
-
-### EXAMPLE USAGE
-```lua
-function FACTION:getDefaultName(client)
-    return 
-end
-```
-***
-
-## FACTION:ddsadsfad(client)
-
-### Parameters
-**client** - Client to get the default name for
-
-### Returns 
-**String** 
-
-### Functionality 
-«
-
-### EXAMPLE USAGE
-```lua
-function FACTION:getDefaultName(client)
-    return 
-end
-```
-***
-
-## FACTION:ddsadsfad(client)
-
-### Parameters
-**client** - Client to get the default name for
-
-### Returns 
-**String** 
-
-### Functionality 
-«
-
-### EXAMPLE USAGE
-```lua
-function FACTION:getDefaultName(client)
-    return 
-end
-```
-***
-
-## FACTION:ddsadsfad(client)
-
-### Parameters
-**client** - Client to get the default name for
-
-### Returns 
-**String** 
-
-### Functionality 
-«
-
-### EXAMPLE USAGE
-```lua
-function FACTION:getDefaultName(client)
-    return 
-end
-```
-***
-
-## FACTION:ddsadsfad(client)
-
-### Parameters
-**client** - Client to get the default name for
-
-### Returns 
-**String** 
-
-### Functionality 
-«
-
-### EXAMPLE USAGE
-```lua
-function FACTION:getDefaultName(client)
-    return 
-end
-```
-***
-
-## FACTION:ddsadsfad(client)
-
-### Parameters
-**client** - Client to get the default name for
-
-### Returns 
-**String** 
-
-### Functionality 
-«
-
-### EXAMPLE USAGE
-```lua
-function FACTION:getDefaultName(client)
-    return 
-end
-```
-***
-
-## FACTION:ddsadsfad(client)
-
-### Parameters
-**client** - Client to get the default name for
-
-### Returns 
-**String** 
-
-### Functionality 
-«
-
-### EXAMPLE USAGE
-```lua
-function FACTION:getDefaultName(client)
-    return 
-end
-```
