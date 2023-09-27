@@ -20,7 +20,7 @@
 [Player](https://github.com/bleonheart/Lilia/wiki/Classes-%E2%80%90-Player)
 ***
 
-## Libraries
+## Hooks
 
 [Classes](https://github.com/bleonheart/Lilia/wiki/Hooks-%E2%80%90-Classes)
 
@@ -29,7 +29,7 @@
 [Modules](https://github.com/bleonheart/Lilia/wiki/Hooks-%E2%80%90-Modules)
 ***
 
-## Hooks
+## Libraries
 
 [lia](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia)
 
