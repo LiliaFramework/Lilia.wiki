@@ -1,10 +1,12 @@
-**Wiki Quick Access** 
+# Wiki Quick Access
 ***
-
-## Core
+## General Information
 [Installation Tutorial](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Installation-Tutorial)
 
 [Lilia Features](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Lilia-Features)
+***
+
+## Core Features Informations
 
 [Class Structure](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Class-Structure)
 
