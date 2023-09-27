@@ -16,7 +16,7 @@ function CLASS:onCanBe(client)
     return client:IsAdmin() or client:getChar():hasFlags("Z") -- Only admins or people with the Z flag are allowed in this class!
 end
 ```
-
+***
 ## CLASS:onSpawn(client)
 Called when a character has spawned in this class.
 
@@ -33,6 +33,7 @@ function CLASS:onSpawn(client)
     client:SetHealth(500) -- Subsequently sets your Health to 500
 end
 ```
+***
 
 ## CLASS:onSet(client)
 Called when a character has joined this class.
@@ -49,6 +50,7 @@ function CLASS:onSet(client)
     client:SetModel("models/police.mdl") -- Sets Model to "models/police.mdl" whenever the client joins the class
 end
 ```
+***
 
 ## CLASS:onLeave(client)
 Called when a character has left this class and has joined a different one.
@@ -67,3 +69,4 @@ function CLASS:onLeave(client)
     hook.Run("PlayerLoadout", client) -- Runs the PlayerLoadout Hook
 end
 ```
+***
