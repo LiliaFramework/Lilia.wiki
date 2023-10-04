@@ -50,9 +50,13 @@ If you haven't already, set up your Garry's Mod server and ensure it's running w
 To install a roleplay schema for your Lilia framework, follow these steps:
 
 1. Download one of the available schemas from the repositories listed below:
-   - [Skeleton Schema](https://github.com/bleonheart/Lilia-Skeleton-Schema)
-   - [1942RP Schema](https://github.com/bleonheart/1942RP-Lilia)
-   - [MafiaRP Schema](https://github.com/bleonheart/MafiaRP-Lilia)
+   - [Skeleton](https://github.com/bleonheart/Lilia-Skeleton)
+   - [1942RP](https://github.com/bleonheart/Lilia-1942RP)
+   - [MafiaRP](https://github.com/bleonheart/Lilia-MafiaRP)
+   - [HL2RP](https://github.com/bleonheart/Lilia-HL2RP)
+   - [CityRP](https://github.com/bleonheart/Lilia-CityRP)
+   - [FalloutRP](https://github.com/bleonheart/Lilia-FalloutRP)
+   - [MetroRP](https://github.com/bleonheart/Lilia-MetroRP)
 
 2. Rename the downloaded folder to match the schema name mentioned in the accompanying `.txt` file.
 
