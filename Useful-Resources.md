@@ -1,11 +1,16 @@
-***
+
 # Websites
 - [Garry's Mod Wiki](https://wiki.facepunch.com/gmod/)
 - [LUA Overview](https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index2bde.html)
 - [LUA Tutorials](https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index7a06.html)
 - [Local Server Tutorial](https://steamcommunity.com/sharedfiles/filedetails/?id=179569412)
 - [Free GMOD Host](https://atomicnetworks.co/garrys-mod-server-hosting)
-
+***
+# Lilia Information
+- [Installation Tutorial](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Installation-Tutorial)
+- [Lilia Features](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Lilia-Features)
+- [Discord](https://discord.gg/52MSnh39vw)
+- [Free Plugins](https://github.com/bleonheart/Lilia-Skeleton)
 ***
 # Sample Schemas
 - [Skeleton](https://github.com/bleonheart/Lilia-Skeleton)
@@ -15,7 +20,4 @@
 - [CityRP](https://github.com/bleonheart/Lilia-CityRP)
 - [FalloutRP](https://github.com/bleonheart/Lilia-FalloutRP)
 - [MetroRP](https://github.com/bleonheart/Lilia-MetroRP)
-***
-# Free Plugins
-- [Lilia Plugins](https://github.com/bleonheart/Lilia-Skeleton)
 ***
