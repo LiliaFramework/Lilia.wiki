@@ -79,6 +79,4 @@ ITEM.model = "models/items/357ammo.mdl" -- The 3D model for the ammo
 ITEM.ammo = "357" -- The type of ammo
 ITEM.ammoAmount = 12 -- The amount of ammo in the box
 ITEM.ammoDesc = "A Box that contains %s of .357 Ammo" -- Description of the ammo box
-ITEM.price = 10 -- The price of the ammo item
-
 ```
