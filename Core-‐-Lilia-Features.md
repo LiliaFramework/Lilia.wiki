@@ -45,3 +45,5 @@
 - **Tons of Commands:** Manage every aspect of your game with a plethora of commands, all limited by CAMI for perfect management.
 
 - **Extensive Documentation:** Access detailed guides for all aspects of the game.
+
+- **Faction & Class Stats:** Easily Manage Your CLASS and FACTION stats upon spawn.
