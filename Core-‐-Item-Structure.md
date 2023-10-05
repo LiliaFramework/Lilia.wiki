@@ -1,4 +1,4 @@
-Items with a specific base must be organized within a folder named after that base. For example, if you have a weapon that uses the 'weapons' base, you should save it under 'items/weapons/sh_itemname.lua'. If an item is not found within a corresponding base folder or if its base is missing, it will default to the basic item base, which only allows for dropping
+Items with a specific base must be organized within a folder named after that base. For example, if you have a weapon that uses the 'weapons' base, you should save it under 'items/weapons/sh_ItemID.lua'. If an item is not found within a corresponding base folder or if its base is missing, it will default to the basic item base, which only allows for dropping
 
 ### Default Item Example:
 ```lua
@@ -6,7 +6,7 @@ ITEM.name = "Test Item" -- The name of the item
 ITEM.desc = "A test item!" -- A brief description of the item
 ITEM.model = "models/props_c17/oildrum001.mdl" -- The 3D model for the item
 ```
-
+[Example](https://github.com/bleonheart/Lilia/blob/2.0/lilia/items/sh_defaultitem.txt)
 ### Weapons Item Example:
 ```lua
 ITEM.name = "AR2" -- The name of the weapon
@@ -17,7 +17,7 @@ ITEM.weaponCategory = "primary" -- The category of the weapon
 ITEM.width = 4 -- The width of the weapon in inventory
 ITEM.height = 2 -- The height of the weapon in inventory
 ```
-
+[Example](https://github.com/bleonheart/Lilia/blob/2.0/lilia/items/weapons/sh_ar2.txt)
 ### Vehicles Item Example:
 ```lua
 ITEM.name = "A Vehicle" -- The name of the vehicle
@@ -26,7 +26,7 @@ ITEM.model = "models/props_c17/BriefCase001a.mdl" -- The 3D model for the vehicl
 ITEM.category = "Vehicles" -- The category of the vehicle
 ITEM.vehicleid = "VehicleID" -- The identifier for the vehicle
 ```
-
+[Example](https://github.com/bleonheart/Lilia/tree/2.0/lilia/items/vehicles/sh_vehicleexample.txt)
 ### Simfphyscars Item Example:
 ```lua
 ITEM.name = "A Simfphys Car" -- The name of the Simfphys car
@@ -35,8 +35,7 @@ ITEM.model = "models/props_c17/BriefCase001a.mdl" -- The 3D model for the Simfph
 ITEM.category = "Vehicles" -- The category of the Simfphys car
 ITEM.vehicleid = "VehicleID" -- The identifier for the Simfphys car
 ```
-
-
+[Example](https://github.com/bleonheart/Lilia/blob/2.0/lilia/items/simfphyscars/sh_carexample.txt)
 ### Outfit Item Example:
 ```lua
 ITEM.name = "Combine Armor" -- The name of the outfit
@@ -46,7 +45,7 @@ ITEM.width = 2 -- The width of the outfit in inventory
 ITEM.height = 2 -- The height of the outfit in inventory
 ITEM.replacements = "models/player/combine_soldier.mdl" -- Model replacement for the player wearing the outfit
 ```
-
+[Example](https://github.com/bleonheart/Lilia/blob/2.0/lilia/items/outfit/sh_rebel_armor.txt)
 ### Entities Item Example:
 ```lua
 ITEM.name = "Item Suit" -- The name of the entities item
@@ -55,7 +54,7 @@ ITEM.model = "models/props_c17/BriefCase001a.mdl" -- The 3D model for the entiti
 ITEM.category = "Entities" -- The category of the entities item
 ITEM.entityid = "item_suit" -- The identifier for the entities item
 ```
-
+[Example](https://github.com/bleonheart/Lilia/blob/2.0/lilia/items/entities/sh_item_suit.txt)
 ### Books Item Example:
 ```lua
 ITEM.name = "Example" -- The name of the book
@@ -71,7 +70,7 @@ EXAMPLE PARAGRAH!
 </p>
 ]] -- The contents of the book, in HTML format
 ```
-
+[Example](https://github.com/bleonheart/Lilia/blob/2.0/lilia/items/books/sh_book.txt)
 ### Ammo Item Example:
 ```lua
 ITEM.name = ".357 Ammo" -- The name of the ammo
@@ -80,3 +79,4 @@ ITEM.ammo = "357" -- The type of ammo
 ITEM.ammoAmount = 12 -- The amount of ammo in the box
 ITEM.ammoDesc = "A Box that contains %s of .357 Ammo" -- Description of the ammo box
 ```
+[Example](https://github.com/bleonheart/Lilia/blob/2.0/lilia/items/ammo/sh_357ammo.txt)
