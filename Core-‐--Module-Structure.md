@@ -11,6 +11,8 @@ MODULE.DevMode = false
 lia.util.include("sh_config.lua") 
 --------------------------------------------------------------------------------------------------------
 ```
+- **[Example Module Source Code](https://github.com/bleonheart/Lilia/blob/2.0/lilia/modules/skills/sh_module.lua)**: This link directs you to the source code of the module.
+
 # Module Configuration
 
 - **`MODULE.name`**: Specifies the name of the module, which is "Skills" in this case. This variable identifies the module.
@@ -22,7 +24,5 @@ lia.util.include("sh_config.lua")
 - **`MODULE.DevMode`**: An example variable tied to this specific module. It's currently set to `false`.
 
 - **`lia.util.include("sh_config.lua")`**: Demonstrates an example of file inclusion. This line includes the 'sh_config.lua' file for this module.
-
-- **[Example Module Source Code](https://github.com/bleonheart/Lilia/blob/2.0/lilia/modules/skills/sh_module.lua)**: This link directs you to the source code of the module.
 
 - **[Default Module List](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90--Module-List)**: This link directs you to the Module List.
