@@ -1,3 +1,7 @@
+## Module List
+
+[Extensive Default Module List and their utilities](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90--Module-List)
+
 ## **Key Features That Distinguish Lilia From Other Frameworks:**
 
 - **Enhanced Performance:** Lilia prioritizes smooth gaming experiences on both the client and server, minimizing disruptions.
