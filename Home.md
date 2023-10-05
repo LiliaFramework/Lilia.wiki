@@ -1,21 +1,22 @@
-# Wiki Quick Access
-***
-## General Information
-[Installation Tutorial](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Installation-Tutorial)
-
-[Lilia Features](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Lilia-Features)
-***
-
-## Core Features Informations
+# File Structure
 
 [Class Structure](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Class-Structure)
 
 [Faction Structure](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Faction-Structure)
 
 [Item Structure](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Item-Structure)
-***
 
-## Classes
+# Hooks
+
+[Classes](https://github.com/bleonheart/Lilia/wiki/Hooks-%E2%80%90-Classes)
+
+[Faction](https://github.com/bleonheart/Lilia/wiki/Hooks-%E2%80%90-Faction)
+
+[Modules](https://github.com/bleonheart/Lilia/wiki/Hooks-%E2%80%90-Modules)
+
+
+# Classes
+
 [Character](https://github.com/bleonheart/Lilia/wiki/Classes-%E2%80%90-Character)
 
 [Entity](https://github.com/bleonheart/Lilia/wiki/Classes-%E2%80%90-Entity)
@@ -25,18 +26,8 @@
 [Item](https://github.com/bleonheart/Lilia/wiki/Classes-%E2%80%90-Item)
 
 [Player](https://github.com/bleonheart/Lilia/wiki/Classes-%E2%80%90-Player)
-***
 
-## Hooks
-
-[Classes](https://github.com/bleonheart/Lilia/wiki/Hooks-%E2%80%90-Classes)
-
-[Faction](https://github.com/bleonheart/Lilia/wiki/Hooks-%E2%80%90-Faction)
-
-[Modules](https://github.com/bleonheart/Lilia/wiki/Hooks-%E2%80%90-Modules)
-***
-
-## Libraries
+# Libraries
 
 [lia](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia)
 
@@ -69,4 +60,3 @@
 [lia.notices](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.notices)
 
 [lia.util](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.util)
-***
