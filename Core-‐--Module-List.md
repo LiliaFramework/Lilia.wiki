@@ -87,3 +87,9 @@
 
 30. [whitelist](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/whitelist) -- Implements a whitelist system for server access.
     - Utility: Restricts server access to authorized players.
+
+31. [moduletweaker](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/moduletweaker) -- Empowers administrators to manage and customize server modules by enabling or disabling them as needed.
+    - Utility: Provides server administrators with the flexibility to fine-tune and tailor the server's functionality to meet specific gameplay and server management requirements.
+
+32. [realisticdamage](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/realisticdamage) -- Enhances the realism of damage mechanics in the game.
+    - Utility: Offers a more authentic gameplay experience by adjusting damage values and mechanics to simulate broken limbs.
