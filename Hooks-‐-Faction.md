@@ -61,7 +61,7 @@ end
 ***
 
 
-## FACTION:onTransferred(character)
+## FACTION:onTransfered(character)
 Called when a player's character has been transferred to this faction.
 
 ### Parameters
@@ -72,7 +72,7 @@ Allows you to run functions on faction transfer
 
 ### EXAMPLE USAGE
 ```lua
-function FACTION:onTransferred(character)
+function FACTION:onTransfered(character)
     character:setModel(table.Random(FACTION.models)) -- Sets your model as your FACTION.Model
 end
 ```
