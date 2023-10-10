@@ -18,6 +18,9 @@ ITEM.width = 4 -- The width of the weapon in inventory
 ITEM.height = 2 -- The height of the weapon in inventory
 ```
 [Example](https://github.com/bleonheart/Lilia/blob/2.0/lilia/items/weapons/sh_ar2.txt)
+
+If you don't wish to manually code weapons, you can enable [this](https://github.com/bleonheart/Lilia/blob/2.0/lilia/modules/easyitemgenerator/sh_config.lua#L2)
+
 ### Vehicles Item Example:
 ```lua
 ITEM.name = "A Vehicle" -- The name of the vehicle
