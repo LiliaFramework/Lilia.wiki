@@ -93,3 +93,9 @@
 
 32. [realisticdamage](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/realisticdamage) -- Enhances the realism of damage mechanics in the game.
     - Utility: Offers a more authentic gameplay experience by adjusting damage values and mechanics to simulate broken limbs.
+
+33. [easyitemgenerator](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/easyitemgenerator) -Simplifies the process of creating weapons and items by enabling automatic generation and easy item creation through code tables.
+    - Utility: Streamlines the development of new in-game weapons and items, making it more accessible and efficient for server administrators and developers.
+
+
+
