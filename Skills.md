@@ -50,5 +50,3 @@ function MODULE:AdjustStaminaRegeneration(client, offset)
     return offset * 5  -- Regain stamina five times as fast when running.
 end
 ```
-
-# [Module Location](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/skills)
