@@ -1,21 +1,10 @@
-# File Structure
-
-[Module Structure](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90--Module-Structure)
-
-[Class Structure](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Class-Structure)
-
-[Faction Structure](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Faction-Structure)
-
-[Item Structure](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Item-Structure)
-
-[Language Structure](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Language-Structure)
-
+# Information
 
 # Framework Hooks
 
-[Classes](https://github.com/bleonheart/Lilia/wiki/Hooks-%E2%80%90-Classes)
+[Classes](https://github.com/bleonheart/Lilia/wiki/Classes)
 
-[Faction](https://github.com/bleonheart/Lilia/wiki/Hooks-%E2%80%90-Faction)
+[Faction](https://github.com/bleonheart/Lilia/wiki/Faction)
 
 # Module Hooks
 
@@ -66,3 +55,15 @@
 [lia.notices](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.notices)
 
 [lia.util](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.util)
+
+# File Structure
+
+[Module Structure](https://github.com/bleonheart/Lilia/wiki/Module-Structure)
+
+[Class Structure](https://github.com/bleonheart/Lilia/wiki/Class-Structure)
+
+[Faction Structure](https://github.com/bleonheart/Lilia/wiki/Faction-Structure)
+
+[Item Structure](https://github.com/bleonheart/Lilia/wiki/Item-Structure)
+
+[Language Structure](https://github.com/bleonheart/Lilia/wiki/Language-Structure)
