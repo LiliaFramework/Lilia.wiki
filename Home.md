@@ -8,7 +8,7 @@
 
 # Module Hooks
 
-- [Skills](https://github.com/bleonheart/Lilia/wiki/Stamina)
+- [Skills](https://github.com/bleonheart/Lilia/wiki/Skills)
 
 # Classes
 
