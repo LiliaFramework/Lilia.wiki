@@ -25,4 +25,4 @@ lia.util.include("sh_config.lua")
 
 - **`lia.util.include("sh_config.lua")`**: Demonstrates an example of file inclusion. This line includes the 'sh_config.lua' file for this module.
 
-- **[Default Module List](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90--Module-List)**: This link directs you to the Module List.
+- **[Default Module List](https://github.com/bleonheart/Lilia/wiki/Module-List)**: This link directs you to the Module List.
