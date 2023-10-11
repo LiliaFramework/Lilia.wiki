@@ -8,53 +8,53 @@
 
 # Module Hooks
 
-[Skills](https://github.com/bleonheart/Lilia/wiki/Hooks-%E2%80%90-Stamina)
+[Skills](https://github.com/bleonheart/Lilia/wiki/Stamina)
 
 # Classes
 
-[Character](https://github.com/bleonheart/Lilia/wiki/Classes-%E2%80%90-Character)
+[Character](https://github.com/bleonheart/Lilia/wiki/Character)
 
-[Entity](https://github.com/bleonheart/Lilia/wiki/Classes-%E2%80%90-Entity)
+[Entity](https://github.com/bleonheart/Lilia/wiki/Entity)
 
-[Inventory](https://github.com/bleonheart/Lilia/wiki/Classes-%E2%80%90-Inventory)
+[Inventory](https://github.com/bleonheart/Lilia/wiki/Inventory)
 
-[Item](https://github.com/bleonheart/Lilia/wiki/Classes-%E2%80%90-Item)
+[Item](https://github.com/bleonheart/Lilia/wiki/Item)
 
-[Player](https://github.com/bleonheart/Lilia/wiki/Classes-%E2%80%90-Player)
+[Player](https://github.com/bleonheart/Lilia/wiki/Player)
 
 # Libraries
 
-[lia](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia)
+[lia](https://github.com/bleonheart/Lilia/wiki/lia)
 
-[lia.anim](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.anim)
+[lia.anim](https://github.com/bleonheart/Lilia/wiki/lia.anim)
 
-[lia.char](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.char)
+[lia.char](https://github.com/bleonheart/Lilia/wiki/lia.char)
 
-[lia.chat](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.chat)
+[lia.chat](https://github.com/bleonheart/Lilia/wiki/lia.chat)
 
-[lia.class](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.class)
+[lia.class](https://github.com/bleonheart/Lilia/wiki/lia.class)
 
-[lia.command](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.command)
+[lia.command](https://github.com/bleonheart/Lilia/wiki/lia.command)
 
-[lia.currency](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.currency)
+[lia.currency](https://github.com/bleonheart/Lilia/wiki/lia.currency)
 
-[lia.data](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.data)
+[lia.data](https://github.com/bleonheart/Lilia/wiki/lia.data)
 
-[lia.faction](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.faction)
+[lia.faction](https://github.com/bleonheart/Lilia/wiki/lia.faction)
 
-[lia.flag](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.flag)
+[lia.flag](https://github.com/bleonheart/Lilia/wiki/lia.flag)
 
-[lia.inventory](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.inventory)
+[lia.inventory](https://github.com/bleonheart/Lilia/wiki/lia.inventory)
 
-[lia.item](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.item)
+[lia.item](https://github.com/bleonheart/Lilia/wiki/lia.item)
 
-[lia.lang](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.lang)
+[lia.lang](https://github.com/bleonheart/Lilia/wiki/lia.lang)
 
-[lia.menu](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.menu)
+[lia.menu](https://github.com/bleonheart/Lilia/wiki/lia.menu)
 
-[lia.notices](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.notices)
+[lia.notices](https://github.com/bleonheart/Lilia/wiki/lia.notices)
 
-[lia.util](https://github.com/bleonheart/Lilia/wiki/Libraries-%E2%80%90-lia.util)
+[lia.util](https://github.com/bleonheart/Lilia/wiki/lia.util)
 
 # File Structure
 
