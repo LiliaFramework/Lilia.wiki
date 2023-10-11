@@ -1,6 +1,6 @@
 ## Module List
 
-[Extensive Default Module List and their utilities](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90--Module-List)
+[Extensive Default Module List and their utilities](https://github.com/bleonheart/Lilia/wiki/Module-List)
 
 ## **Key Features That Distinguish Lilia From Other Frameworks:**
 
