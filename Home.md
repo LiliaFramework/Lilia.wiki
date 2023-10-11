@@ -11,13 +11,15 @@
 [Language Structure](https://github.com/bleonheart/Lilia/wiki/Core-%E2%80%90-Language-Structure)
 
 
-# Hooks
+# Framework Hooks
 
 [Classes](https://github.com/bleonheart/Lilia/wiki/Hooks-%E2%80%90-Classes)
 
 [Faction](https://github.com/bleonheart/Lilia/wiki/Hooks-%E2%80%90-Faction)
 
-[Modules](https://github.com/bleonheart/Lilia/wiki/Hooks-%E2%80%90-Modules)
+# Module Hooks
+
+[Skills](https://github.com/bleonheart/Lilia/wiki/Hooks-%E2%80%90-Stamina)
 
 # Classes
 
