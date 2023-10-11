@@ -1,7 +1,3 @@
-## Module List
-
-[Extensive Default Module List and their utilities](https://github.com/bleonheart/Lilia/wiki/Module-List)
-
 ## **Key Features That Distinguish Lilia From Other Frameworks:**
 
 - **Enhanced Performance:** Lilia prioritizes smooth gaming experiences on both the client and server, minimizing disruptions.
@@ -51,3 +47,6 @@
 - **Extensive Documentation:** Access detailed guides for all aspects of the game.
 
 - **Faction & Class Stats:** Easily Manage Your CLASS and FACTION stats upon spawn.
+## Module List
+
+[Extensive Default Module List and their utilities](https://github.com/bleonheart/Lilia/wiki/Module-List)
