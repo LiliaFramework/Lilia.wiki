@@ -1,11 +1,4 @@
-# Information
-- [Feature List](https://github.com/bleonheart/Lilia/wiki/Features-List)
 
-- [Module List](https://github.com/bleonheart/Lilia/wiki/Module-List)
-
-- [Instalation Tutorial](https://github.com/bleonheart/Lilia/wiki/Installation-Tutorial)
-
-- [Community Discord](https://discord.gg/52MSnh39vw)
 
 # Framework Hooks
 
@@ -75,22 +68,4 @@
 
 - [Language Structure](https://github.com/bleonheart/Lilia/wiki/Language-Structure)
 
-# Curated Content Repositories
 
-- [Framework](https://github.com/bleonheart/Lilia)
-
-- [Skeleton Schema](https://github.com/bleonheart/Lilia-Skeleton)
-
-- [1942RP Schema](https://github.com/bleonheart/Lilia-1942RP)
-
-- [MafiaRP Schema](https://github.com/bleonheart/Lilia-MafiaRP)
-
-- [HL2RP Schema](https://github.com/bleonheart/Lilia-HL2RP)
-
-- [CityRP Schema](https://github.com/bleonheart/Lilia-CityRP)
-
-- [FalloutRP Schema](https://github.com/bleonheart/Lilia-FalloutRP)
-
-- [MetroRP Schema](https://github.com/bleonheart/Lilia-MetroRP)
-
-- [Public Plugins](https://github.com/bleonheart/Lilia-Plugins)
