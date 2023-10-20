@@ -22,30 +22,30 @@ This allows for lilia to dynamically retrieve the correct translation based on t
 Here are the default language localization files of Lilia:
 #### English Language File
 - Language ID: `"english"`
-- File: [English Language File](https://github.com/bleonheart/Lilia/blob/2.0/lilia/languages/sh_english.lua)
+- File: [English Language File](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/core/languages/sh_english.lua)
 
 #### Portuguese Language File
 - Language ID: `"portuguese"`
-- File: [Portuguese Language File](https://github.com/bleonheart/Lilia/blob/2.0/lilia/languages/sh_portuguese.lua)
+- File: [Portuguese Language File](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/core/languages/sh_portuguese.lua)
 
 #### French Language File
 - Language ID: `"french"`
-- File: [French Language File](https://github.com/bleonheart/Lilia/blob/2.0/lilia/languages/sh_french.lua)
+- File: [French Language File](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/core/languages/sh_french.lua)
 
 #### Polish Language File
 - Language ID: `"polish"`
-- File: [Polish Language File](https://github.com/bleonheart/Lilia/blob/2.0/lilia/languages/sh_polish.lua)
+- File: [Polish Language File](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/core/languages/sh_polish.lua)
 
 #### Russian Language File
 - Language ID: `"russian"`
-- File: [Russian Language File](https://github.com/bleonheart/Lilia/blob/2.0/lilia/languages/sh_russian.lua)
+- File: [Russian Language File](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/core/languages/sh_russian.lua)
 
 #### Dutch Language File
 - Language ID: `"dutch"`
-- File: [Dutch Language File](https://github.com/bleonheart/Lilia/blob/2.0/lilia/languages/sh_dutch.lua)
+- File: [Dutch Language File](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/core/languages/sh_dutch.lua)
 
 #### Spanish Language File
 - Language ID: `"spanish"`
-- File: [Spanish Language File](https://github.com/bleonheart/Lilia/blob/2.0/lilia/languages/sh_spanish.lua)
+- File: [Spanish Language File](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/core/languages/sh_spanish.lua)
 
 These language files provide translations for the variables used in the Lua script, allowing the application or game to support multiple languages.
