@@ -72,4 +72,8 @@
 
 - [Language Structure](https://github.com/bleonheart/Lilia/wiki/Language-Structure)
 
+# Commands
+
+- [Commands](https://github.com/bleonheart/Lilia/wiki/Commands)
+
 
