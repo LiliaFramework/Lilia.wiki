@@ -8,7 +8,7 @@
 
 # Module Hooks
 
-- [Skills](https://github.com/bleonheart/Lilia/wiki/Skills) -  [Location](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/skills)
+- [Skills](https://github.com/bleonheart/Lilia/wiki/Skills) -  [Location](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/roleplay/modules/skills)
 - [Skills](https://github.com/bleonheart/Lilia/wiki/Skills) -  [Location](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/skills)
 - [Skills](https://github.com/bleonheart/Lilia/wiki/Skills) -  [Location](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/skills)
 - [Skills](https://github.com/bleonheart/Lilia/wiki/Skills) -  [Location](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/skills)
