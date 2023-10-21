@@ -1,5 +1,13 @@
 # General Information
 
+- [Built-In Content List](https://github.com/bleonheart/Lilia/wiki/Features-List)
+
+- [Instalation Tutorial](https://github.com/bleonheart/Lilia/wiki/Installation-Tutorial)
+
+- [Curated Repositories](https://github.com/bleonheart/Lilia/wiki/Installation-Tutorial)
+
+- [Community Discord](https://discord.gg/52MSnh39vw)
+
 - [Commands](https://github.com/bleonheart/Lilia/wiki/Commands)
 
 # Framework Hooks
