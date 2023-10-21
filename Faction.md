@@ -16,6 +16,7 @@ function FACTION:getDefaultName(client)
     return "CT-" .. math.random(111111, 999999) -- This will set their name as CT-XXXXXX where as those 6 numerals are random generated 
 end
 ```
+[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/gamemode/backend/core/hooks/sh_hooks.lua#L302)
 ***
 
 ## FACTION:OnCharCreated(client, character)
@@ -36,6 +37,7 @@ function FACTION:OnCharCreated(client, character)
 	inventory:add("fancy_suit") -- Adds a Fancy Suit Item
 end
 ```
+[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/modules/core/modules/mainmenu/netcalls/sv_netcalls.lua#L104)
 ***
 
 ## FACTION:onSpawn(client)
@@ -58,6 +60,7 @@ function FACTION:onSpawn(client)
     client:SetMaxArmor(self.Armor)  -- Sets Armor HP to client
 end
 ```
+[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/gamemode/backend/core/sv_spawns.lua#L95)
 ***
 
 
@@ -76,4 +79,5 @@ function FACTION:onTransfered(character)
     character:setModel(table.Random(FACTION.models)) -- Sets your model as your FACTION.Model
 end
 ```
+[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/gamemode/commands/sv_character.lua#L90)
 ***
