@@ -16,7 +16,7 @@ lia.util.include("cl_module.lua")
 [View source »](https://github.com/bleonheart/Lilia/blob/2.0/lilia/modules/roleplay/modules/skills/sh_module.lua)
 
 
-# Module Configuration
+## Module Configuration
 
 - **`MODULE.name`**: Specifies the name of the module, which is "Skills" in this case. This variable identifies the module.
 
