@@ -51,3 +51,5 @@ FACTION_MINECRAFTER = FACTION.index
 
 - **FACTION.index**: The Unique ID (UniqueID) of the faction. This is a unique identifier used to distinguish this faction from others. It corresponds to a Garry's Mod team index or identifier.
 
+[View source »](https://github.com/bleonheart/Lilia/blob/2.0/lilia/gamemode/backend/core/sv_spawns.lua#L33)
+
