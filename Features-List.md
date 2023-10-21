@@ -49,4 +49,4 @@
 - **Faction & Class Stats:** Easily Manage Your CLASS and FACTION stats upon spawn.
 ## Module List
 
-[Extensive Default Module List and their utilities](https://github.com/bleonheart/Lilia/wiki/Module-List)
+[Extensive Default Module List and their utilities](https://github.com/Lilia-Framework/Lilia/wiki/Module-List)
