@@ -48,4 +48,5 @@ CLASS_STEVE = CLASS.index
 - **CLASS.bloodcolor**: *(Optional)* This variable allows you to specify the blood color of players in the class when they take damage. You can use the blood enums provided by Garry's Mod, which are listed in [Blood Color ENUMS](https://wiki.facepunch.com/gmod/Enums/BLOOD_COLOR). For example, you can set it to BLOOD_COLOR_YELLOW to make the class's blood appear yellow when they are injured. **Default is BLOOD_COLOR_RED**.
 
 - **CLASS.index**: The Unique ID (UniqueID) of the class. This is a unique identifier used to distinguish this class from others.
+[View source »](https://github.com/bleonheart/Lilia/blob/2.0/lilia/gamemode/backend/core/sv_spawns.lua#L100)
 
