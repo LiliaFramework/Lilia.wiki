@@ -16,6 +16,7 @@ function CLASS:onCanBe(client)
     return client:IsAdmin() or client:getChar():hasFlags("Z") -- Only admins or people with the Z flag are allowed in this class!
 end
 ```
+[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/gamemode/backend/libs/sh_class.lua#L37)
 ***
 ## CLASS:onSpawn(client)
 Called when a character has spawned in this class.
@@ -33,6 +34,7 @@ function CLASS:onSpawn(client)
     client:SetHealth(500) -- Subsequently sets your Health to 500
 end
 ```
+[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/gamemode/backend/core/sv_spawns.lua#L158)
 ***
 
 ## CLASS:onSet(client)
@@ -50,6 +52,7 @@ function CLASS:onSet(client)
     client:SetModel("models/police.mdl") -- Sets Model to "models/police.mdl" whenever the client joins the class
 end
 ```
+[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/gamemode/backend/core/hooks/sh_hooks.lua#L373)
 ***
 
 ## CLASS:onLeave(client)
@@ -69,4 +72,5 @@ function CLASS:onLeave(client)
     hook.Run("PlayerLoadout", client) -- Runs the PlayerLoadout Hook
 end
 ```
+[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/gamemode/backend/core/hooks/sh_hooks.lua#L377)
 ***
