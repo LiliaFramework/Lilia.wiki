@@ -13,7 +13,8 @@ lia.util.include("sh_config.lua")
 lia.util.include("cl_module.lua")
 --------------------------------------------------------------------------------------------------------------------------
 ```
-- **[Example Module Source Code](https://github.com/bleonheart/Lilia/blob/2.0/lilia/modules/roleplay/modules/skills/sh_module.lua)**: This link directs you to the source code of the module.
+[View source »](https://github.com/bleonheart/Lilia/blob/2.0/lilia/modules/roleplay/modules/skills/sh_module.lua)
+
 
 # Module Configuration
 
