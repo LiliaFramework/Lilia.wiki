@@ -16,7 +16,7 @@ function MODULE:AdjustStaminaOffset(client, offset)
     return offset * 2 -- Double the stamina changes for a faster drain/regain.
 end
 ```
-[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/modules/roleplay/modules/skills/libs/sh_stamina.lua#L14)
+[View source »](https://github.com/Lilia-Framework/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/modules/roleplay/modules/skills/libs/sh_stamina.lua#L14)
 
 ## AdjustStaminaOffsetRunning(client, offset)
 Adjusts a running player's stamina offset amount. This is called when the player's stamina is about to be changed and he is running; every `0.25` seconds on the server, and every frame on the client.
@@ -34,7 +34,7 @@ function MODULE:AdjustStaminaOffsetRunning(client, offset)
     return offset * 2  -- Double the stamina changes for a faster drain/regain.
 end
 ```
-[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/modules/roleplay/modules/skills/libs/sh_stamina.lua#L9)
+[View source »](https://github.com/Lilia-Framework/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/modules/roleplay/modules/skills/libs/sh_stamina.lua#L9)
 ## AdjustStaminaRegeneration(client, offset)
 Adjusts a running player's stamina offset amount. This is called when the player's stamina is about to be changed and he is running; every `0.25` seconds on the server, and every frame on the client.
 
@@ -51,7 +51,7 @@ function MODULE:AdjustStaminaRegeneration(client, offset)
     return offset * 5  -- Regain stamina five times as fast when running.
 end
 ```
-[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/modules/roleplay/modules/skills/libs/sh_stamina.lua#L11)
+[View source »](https://github.com/Lilia-Framework/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/modules/roleplay/modules/skills/libs/sh_stamina.lua#L11)
 
 ## CharGetMaxStamina(character)
 Adds the ability to override lia.config.DefaultStamina.
@@ -73,7 +73,7 @@ function MODULE:CharGetMaxStamina(character)
     end
 end
 ```
-[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/modules/roleplay/modules/skills/meta/sh_meta.lua#L4)
+[View source »](https://github.com/Lilia-Framework/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/modules/roleplay/modules/skills/meta/sh_meta.lua#L4)
 
 ## PlayerStaminaGained(character)
 Called on Stamina Gained.
@@ -92,7 +92,7 @@ function MODULE:PlayerStaminaGained(character)
     end
 end
 ```
-[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/modules/roleplay/modules/skills/libs/sh_stamina.lua#L28)
+[View source »](https://github.com/Lilia-Framework/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/modules/roleplay/modules/skills/libs/sh_stamina.lua#L28)
 
 ## PlayerStaminaLost(character)
 Called on Stamina Lost.
@@ -111,4 +111,4 @@ function MODULE:PlayerStaminaLost(character)
     end
 end
 ```
-[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/modules/roleplay/modules/skills/libs/sh_stamina.lua#L25)
+[View source »](https://github.com/Lilia-Framework/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/modules/roleplay/modules/skills/libs/sh_stamina.lua#L25)
