@@ -14,7 +14,7 @@
 
 ###  File Structure
 
-- [Commands Structure](https://github.com/bleonheart/Lilia/wiki/Commands)
+- [Commands Structure](https://github.com/bleonheart/Lilia/wiki/Command-Structure)
 
 - [Module Structure](https://github.com/bleonheart/Lilia/wiki/Module-Structure)
 
