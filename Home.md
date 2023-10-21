@@ -4,7 +4,7 @@
 
 - [Instalation Tutorial](https://github.com/bleonheart/Lilia/wiki/Installation-Tutorial)
 
-- [Curated Repositories](https://github.com/bleonheart/Lilia/wiki/Installation-Tutorial)
+- [Curated Content Repositories](https://github.com/bleonheart/Lilia/wiki/Curated-Content-Repositories)
 
 - [Community Discord](https://discord.gg/52MSnh39vw)
 
