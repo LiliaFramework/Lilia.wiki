@@ -34,6 +34,7 @@ lia.command.add("charsetskin", {
 })
 
 ```
+[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/gamemode/commands/sv_character.lua#L201)
 ## Command Variables
 
 - **privilege**: This variable specifies the permission associated with the command. It determines who is allowed to use the command and what actions they can perform.
@@ -43,5 +44,3 @@ lia.command.add("charsetskin", {
 - **syntax**: This variable provides information about the command's syntax. It helps users understand how to correctly structure their input when using the command.
 
 - **onRun**: This is a function that defines what actions should be executed when the command is used. It specifies the actual behavior of the command, including any processing or tasks it should perform.
-
-[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/gamemode/commands/sv_character.lua#L201)
