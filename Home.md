@@ -13,15 +13,15 @@
 
 # Meta
 
-- [Character](https://github.com/bleonheart/Lilia/wiki/Character)
+- [Character](https://github.com/bleonheart/Lilia/wiki/Character-Meta)
 
-- [Entity](https://github.com/bleonheart/Lilia/wiki/Entity)
+- [Entity](https://github.com/bleonheart/Lilia/wiki/Entity-Meta)
 
-- [Inventory](https://github.com/bleonheart/Lilia/wiki/Inventory)
+- [Inventory](https://github.com/bleonheart/Lilia/wiki/Inventory-Meta)
 
-- [Item](https://github.com/bleonheart/Lilia/wiki/Item)
+- [Item](https://github.com/bleonheart/Lilia/wiki/Item-Meta)
 
-- [Player](https://github.com/bleonheart/Lilia/wiki/Player)
+- [Player](https://github.com/bleonheart/Lilia/wiki/Player-Meta)
 
 # Libraries
 
