@@ -6,7 +6,7 @@
 
 - [Commands List](https://github.com/bleonheart/Lilia/wiki/Commands)
 
-- [Built-In Features ## List](https://github.com/bleonheart/Lilia/wiki/Features-List)
+- [Built-In Features List](https://github.com/bleonheart/Lilia/wiki/Features-List)
 
 - [Built-In Modules List](https://github.com/bleonheart/Lilia/wiki/Module-List)
 
