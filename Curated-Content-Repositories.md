@@ -1,4 +1,4 @@
-# Curated Content Repositories
+# Official Repositories
 - [Framework](https://github.com/bleonheart/Lilia)
 - [Skeleton Schema](https://github.com/bleonheart/Lilia-Skeleton)
 - [1942RP Schema](https://github.com/bleonheart/Lilia-1942RP)
