@@ -1,109 +1,109 @@
 # About Lilia
 ## Useful Information
-- [Instalation Tutorial](https://github.com/bleonheart/Lilia/wiki/Installation-Tutorial)
+- [Instalation Tutorial](https://github.com/Lilia-Framework/Lilia/wiki/Installation-Tutorial)
 
 - [Workshop Content](https://steamcommunity.com/sharedfiles/filedetails/?id=2959728255)
 
 ## Features List
 
-- [Built-In Features List](https://github.com/bleonheart/Lilia/wiki/Features-List)
+- [Built-In Features List](https://github.com/Lilia-Framework/Lilia/wiki/Features-List)
 
-- [Built-In Modules List](https://github.com/bleonheart/Lilia/wiki/Module-List)
+- [Built-In Modules List](https://github.com/Lilia-Framework/Lilia/wiki/Module-List)
 
-- [Commands List](https://github.com/bleonheart/Lilia/wiki/Commands)
+- [Commands List](https://github.com/Lilia-Framework/Lilia/wiki/Commands)
 ## Community
 
 - [Community Discord](https://discord.gg/52MSnh39vw)
 
-- [Curated Content Repositories](https://github.com/bleonheart/Lilia/wiki/Curated-Content-Repositories)
+- [Curated Content Repositories](https://github.com/Lilia-Framework/Lilia/wiki/Curated-Content-Repositories)
 # Framework Methods
 
 ## Libraries
 ### Core Libraries
 
-- [lia](https://github.com/bleonheart/Lilia/wiki/lia)
+- [lia](https://github.com/Lilia-Framework/Lilia/wiki/lia)
 
 ### Character Libraries
-- [lia.char](https://github.com/bleonheart/Lilia/wiki/lia.char)
-- [lia.item](https://github.com/bleonheart/Lilia/wiki/lia.item)
-- [lia.inventory](https://github.com/bleonheart/Lilia/wiki/lia.inventory)
-- [lia.class](https://github.com/bleonheart/Lilia/wiki/lia.class)
-- [lia.faction](https://github.com/bleonheart/Lilia/wiki/lia.faction)
+- [lia.char](https://github.com/Lilia-Framework/Lilia/wiki/lia.char)
+- [lia.item](https://github.com/Lilia-Framework/Lilia/wiki/lia.item)
+- [lia.inventory](https://github.com/Lilia-Framework/Lilia/wiki/lia.inventory)
+- [lia.class](https://github.com/Lilia-Framework/Lilia/wiki/lia.class)
+- [lia.faction](https://github.com/Lilia-Framework/Lilia/wiki/lia.faction)
 
 ### Management Libraries
-- [lia.flag](https://github.com/bleonheart/Lilia/wiki/lia.flag)
-- [lia.command](https://github.com/bleonheart/Lilia/wiki/lia.command)
-- [lia.chat](https://github.com/bleonheart/Lilia/wiki/lia.chat)
-- [lia.currency](https://github.com/bleonheart/Lilia/wiki/lia.currency)
-- [lia.data](https://github.com/bleonheart/Lilia/wiki/lia.data)
+- [lia.flag](https://github.com/Lilia-Framework/Lilia/wiki/lia.flag)
+- [lia.command](https://github.com/Lilia-Framework/Lilia/wiki/lia.command)
+- [lia.chat](https://github.com/Lilia-Framework/Lilia/wiki/lia.chat)
+- [lia.currency](https://github.com/Lilia-Framework/Lilia/wiki/lia.currency)
+- [lia.data](https://github.com/Lilia-Framework/Lilia/wiki/lia.data)
 
 ### Utilitary Libraries
-- [lia.anim](https://github.com/bleonheart/Lilia/wiki/lia.anim)
+- [lia.anim](https://github.com/Lilia-Framework/Lilia/wiki/lia.anim)
 
-- [lia.lang](https://github.com/bleonheart/Lilia/wiki/lia.lang)
+- [lia.lang](https://github.com/Lilia-Framework/Lilia/wiki/lia.lang)
 
-- [lia.menu](https://github.com/bleonheart/Lilia/wiki/lia.menu)
+- [lia.menu](https://github.com/Lilia-Framework/Lilia/wiki/lia.menu)
 
-- [lia.notices](https://github.com/bleonheart/Lilia/wiki/lia.notices)
+- [lia.notices](https://github.com/Lilia-Framework/Lilia/wiki/lia.notices)
 
-- [lia.util](https://github.com/bleonheart/Lilia/wiki/lia.util)
+- [lia.util](https://github.com/Lilia-Framework/Lilia/wiki/lia.util)
 ## Hooks
 ### Core Hooks
-- [Faction](https://github.com/bleonheart/Lilia/wiki/Faction)
+- [Faction](https://github.com/Lilia-Framework/Lilia/wiki/Faction)
 
-- [Classes](https://github.com/bleonheart/Lilia/wiki/Classes)
+- [Classes](https://github.com/Lilia-Framework/Lilia/wiki/Classes)
 
-- [Placeholder Hook Group](https://github.com/bleonheart/Lilia/wiki)
+- [Placeholder Hook Group](https://github.com/Lilia-Framework/Lilia/wiki)
 
-- [Placeholder Hook Group](https://github.com/bleonheart/Lilia/wiki)
+- [Placeholder Hook Group](https://github.com/Lilia-Framework/Lilia/wiki)
 
-- [Placeholder Hook Group](https://github.com/bleonheart/Lilia/wiki)
+- [Placeholder Hook Group](https://github.com/Lilia-Framework/Lilia/wiki)
 
-- [Placeholder Hook Group](https://github.com/bleonheart/Lilia/wiki)
+- [Placeholder Hook Group](https://github.com/Lilia-Framework/Lilia/wiki)
 
 ### Module Hooks
-- [Skills](https://github.com/bleonheart/Lilia/wiki/Skills) -  [Location](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/roleplay/modules/skills)
-- [Placeholder Module](https://github.com/bleonheart/Lilia/wiki) -  [Location](https://github.com/bleonheart/Lilia/wiki/)
+- [Skills](https://github.com/Lilia-Framework/Lilia/wiki/Skills) -  [Location](https://github.com/Lilia-Framework/Lilia/tree/2.0/lilia/modules/roleplay/modules/skills)
+- [Placeholder Module](https://github.com/Lilia-Framework/Lilia/wiki) -  [Location](https://github.com/Lilia-Framework/Lilia/wiki/)
 
-- [Placeholder Module](https://github.com/bleonheart/Lilia/wiki) -  [Location](https://github.com/bleonheart/Lilia/wiki/)
+- [Placeholder Module](https://github.com/Lilia-Framework/Lilia/wiki) -  [Location](https://github.com/Lilia-Framework/Lilia/wiki/)
 
-- [Placeholder Module](https://github.com/bleonheart/Lilia/wiki) -  [Location](https://github.com/bleonheart/Lilia/wiki/)
+- [Placeholder Module](https://github.com/Lilia-Framework/Lilia/wiki) -  [Location](https://github.com/Lilia-Framework/Lilia/wiki/)
 
-- [Placeholder Module](https://github.com/bleonheart/Lilia/wiki) -  [Location](https://github.com/bleonheart/Lilia/wiki/)
+- [Placeholder Module](https://github.com/Lilia-Framework/Lilia/wiki) -  [Location](https://github.com/Lilia-Framework/Lilia/wiki/)
 
-- [Placeholder Module](https://github.com/bleonheart/Lilia/wiki) -  [Location](https://github.com/bleonheart/Lilia/wiki/)
+- [Placeholder Module](https://github.com/Lilia-Framework/Lilia/wiki) -  [Location](https://github.com/Lilia-Framework/Lilia/wiki/)
 
-- [Placeholder Module](https://github.com/bleonheart/Lilia/wiki) -  [Location](https://github.com/bleonheart/Lilia/wiki/)
+- [Placeholder Module](https://github.com/Lilia-Framework/Lilia/wiki) -  [Location](https://github.com/Lilia-Framework/Lilia/wiki/)
 
-- [Placeholder Module](https://github.com/bleonheart/Lilia/wiki) -  [Location](https://github.com/bleonheart/Lilia/wiki/)
+- [Placeholder Module](https://github.com/Lilia-Framework/Lilia/wiki) -  [Location](https://github.com/Lilia-Framework/Lilia/wiki/)
 
-- [Placeholder Module](https://github.com/bleonheart/Lilia/wiki/) -  [Location](https://github.com/bleonheart/Lilia/wiki/)
+- [Placeholder Module](https://github.com/Lilia-Framework/Lilia/wiki/) -  [Location](https://github.com/Lilia-Framework/Lilia/wiki/)
 
 ###  File Structure
 
-- [Commands Structure](https://github.com/bleonheart/Lilia/wiki/Command-Structure)
+- [Commands Structure](https://github.com/Lilia-Framework/Lilia/wiki/Command-Structure)
 
-- [Module Structure](https://github.com/bleonheart/Lilia/wiki/Module-Structure)
+- [Module Structure](https://github.com/Lilia-Framework/Lilia/wiki/Module-Structure)
 
-- [Class Structure](https://github.com/bleonheart/Lilia/wiki/Class-Structure)
+- [Class Structure](https://github.com/Lilia-Framework/Lilia/wiki/Class-Structure)
 
-- [Faction Structure](https://github.com/bleonheart/Lilia/wiki/Faction-Structure)
+- [Faction Structure](https://github.com/Lilia-Framework/Lilia/wiki/Faction-Structure)
 
-- [Item Structure](https://github.com/bleonheart/Lilia/wiki/Item-Structure)
+- [Item Structure](https://github.com/Lilia-Framework/Lilia/wiki/Item-Structure)
 
-- [Language Structure](https://github.com/bleonheart/Lilia/wiki/Language-Structure)
+- [Language Structure](https://github.com/Lilia-Framework/Lilia/wiki/Language-Structure)
 
 ## Meta
 
-- [Character Meta](https://github.com/bleonheart/Lilia/wiki/Character-Meta)
+- [Character Meta](https://github.com/Lilia-Framework/Lilia/wiki/Character-Meta)
 
-- [Entity Meta](https://github.com/bleonheart/Lilia/wiki/Entity-Meta)
+- [Entity Meta](https://github.com/Lilia-Framework/Lilia/wiki/Entity-Meta)
 
-- [Inventory Meta](https://github.com/bleonheart/Lilia/wiki/Inventory-Meta)
+- [Inventory Meta](https://github.com/Lilia-Framework/Lilia/wiki/Inventory-Meta)
 
-- [Item Meta](https://github.com/bleonheart/Lilia/wiki/Item-Meta)
+- [Item Meta](https://github.com/Lilia-Framework/Lilia/wiki/Item-Meta)
 
-- [Player Meta](https://github.com/bleonheart/Lilia/wiki/Player-Meta)
+- [Player Meta](https://github.com/Lilia-Framework/Lilia/wiki/Player-Meta)
 
 
 # Useful Links
