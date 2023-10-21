@@ -4,11 +4,11 @@
 
 - [Instalation Tutorial](https://github.com/bleonheart/Lilia/wiki/Installation-Tutorial)
 
-- [Commands List](https://github.com/bleonheart/Lilia/wiki/Commands)
-
 - [Built-In Features List](https://github.com/bleonheart/Lilia/wiki/Features-List)
 
 - [Built-In Modules List](https://github.com/bleonheart/Lilia/wiki/Module-List)
+
+- [Commands List](https://github.com/bleonheart/Lilia/wiki/Commands)
 
 - [Workshop Content](https://steamcommunity.com/sharedfiles/filedetails/?id=2959728255)
 
