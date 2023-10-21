@@ -10,7 +10,7 @@
 
 - [Built-In Modules List](https://github.com/bleonheart/Lilia/wiki/Module-List)
 
-- [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2959728255)
+- [Workshop Content](https://steamcommunity.com/sharedfiles/filedetails/?id=2959728255)
 
 ###  File Structure
 
