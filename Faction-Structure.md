@@ -10,6 +10,7 @@ FACTION.pay = 50
 FACTION.payTimer = 3600 
 FACTION_MINECRAFTER = FACTION.index
 ```
+[View source »](https://github.com/bleonheart/Lilia/blob/2.0/lilia/gamemode/backend/core/sv_spawns.lua#L33)
 ## Faction Variables
 - **FACTION.name**: The name of your faction.
 
@@ -50,6 +51,3 @@ FACTION_MINECRAFTER = FACTION.index
 - **FACTION.bloodcolor**: *(Optional)* This variable allows you to specify the blood color of players in the faction when they take damage. You can use the blood enums provided by Garry's Mod, which are listed in [Blood Color ENUMS](https://wiki.facepunch.com/gmod/Enums/BLOOD_COLOR). For example, you can set it to BLOOD_COLOR_YELLOW to make the faction's blood appear yellow when they are injured. **Default is BLOOD_COLOR_RED**.
 
 - **FACTION.index**: The Unique ID (UniqueID) of the faction. This is a unique identifier used to distinguish this faction from others. It corresponds to a Garry's Mod team index or identifier.
-
-[View source »](https://github.com/bleonheart/Lilia/blob/2.0/lilia/gamemode/backend/core/sv_spawns.lua#L33)
-
