@@ -1,17 +1,20 @@
 # General Information
 
-### Community
-- [Built-In Content List](https://github.com/bleonheart/Lilia/wiki/Features-List)
+### About Lilia
 
 - [Instalation Tutorial](https://github.com/bleonheart/Lilia/wiki/Installation-Tutorial)
 
-- [Curated Content Repositories](https://github.com/bleonheart/Lilia/wiki/Curated-Content-Repositories)
+- [Commands List](https://github.com/bleonheart/Lilia/wiki/Commands)
 
-- [Community Discord](https://discord.gg/52MSnh39vw)
+- [Built-In Features ## List](https://github.com/bleonheart/Lilia/wiki/Features-List)
 
-- [Commands](https://github.com/bleonheart/Lilia/wiki/Commands)
+- [Built-In Modules List](https://github.com/bleonheart/Lilia/wiki/Module-List)
+
+- [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2959728255)
 
 ###  File Structure
+
+- [Commands Structure](https://github.com/bleonheart/Lilia/wiki/Commands)
 
 - [Module Structure](https://github.com/bleonheart/Lilia/wiki/Module-Structure)
 
@@ -23,17 +26,23 @@
 
 - [Language Structure](https://github.com/bleonheart/Lilia/wiki/Language-Structure)
 
-# Meta
+### Community
 
-- [Character](https://github.com/bleonheart/Lilia/wiki/Character-Meta)
+- [Community Discord](https://discord.gg/52MSnh39vw)
 
-- [Entity](https://github.com/bleonheart/Lilia/wiki/Entity-Meta)
+- [Curated Content Repositories](https://github.com/bleonheart/Lilia/wiki/Curated-Content-Repositories)
 
-- [Inventory](https://github.com/bleonheart/Lilia/wiki/Inventory-Meta)
+# Classes
 
-- [Item](https://github.com/bleonheart/Lilia/wiki/Item-Meta)
+- [Character Meta](https://github.com/bleonheart/Lilia/wiki/Character-Meta)
 
-- [Player](https://github.com/bleonheart/Lilia/wiki/Player-Meta)
+- [Entity Meta](https://github.com/bleonheart/Lilia/wiki/Entity-Meta)
+
+- [Inventory Meta](https://github.com/bleonheart/Lilia/wiki/Inventory-Meta)
+
+- [Item Meta](https://github.com/bleonheart/Lilia/wiki/Item-Meta)
+
+- [Player Meta](https://github.com/bleonheart/Lilia/wiki/Player-Meta)
 
 # Libraries
 
@@ -70,10 +79,9 @@
 - [lia.util](https://github.com/bleonheart/Lilia/wiki/lia.util)
 
 # Hooks
-## Framework Hooks
+### Framework Hooks
 - [Classes](https://github.com/bleonheart/Lilia/wiki/Classes)
 
 - [Faction](https://github.com/bleonheart/Lilia/wiki/Faction)
-
-## Module Hooks
+### Module Hooks
 - [Skills](https://github.com/bleonheart/Lilia/wiki/Skills) -  [Location](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/roleplay/modules/skills)
