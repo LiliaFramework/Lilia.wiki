@@ -1,3 +1,7 @@
+# General Information
+
+- [Commands](https://github.com/bleonheart/Lilia/wiki/Commands)
+
 # Framework Hooks
 
 - [Classes](https://github.com/bleonheart/Lilia/wiki/Classes)
@@ -7,9 +11,6 @@
 # Module Hooks
 
 - [Skills](https://github.com/bleonheart/Lilia/wiki/Skills) -  [Location](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/roleplay/modules/skills)
-- [Skills](https://github.com/bleonheart/Lilia/wiki/Skills) -  [Location](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/skills)
-- [Skills](https://github.com/bleonheart/Lilia/wiki/Skills) -  [Location](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/skills)
-- [Skills](https://github.com/bleonheart/Lilia/wiki/Skills) -  [Location](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/skills)
 
 # Meta
 
@@ -68,9 +69,3 @@
 - [Item Structure](https://github.com/bleonheart/Lilia/wiki/Item-Structure)
 
 - [Language Structure](https://github.com/bleonheart/Lilia/wiki/Language-Structure)
-
-# Commands
-
-- [Commands](https://github.com/bleonheart/Lilia/wiki/Commands)
-
-
