@@ -1,5 +1,6 @@
 # General Information
 
+### Community
 - [Built-In Content List](https://github.com/bleonheart/Lilia/wiki/Features-List)
 
 - [Instalation Tutorial](https://github.com/bleonheart/Lilia/wiki/Installation-Tutorial)
@@ -10,15 +11,17 @@
 
 - [Commands](https://github.com/bleonheart/Lilia/wiki/Commands)
 
-# Framework Hooks
+###  File Structure
 
-- [Classes](https://github.com/bleonheart/Lilia/wiki/Classes)
+- [Module Structure](https://github.com/bleonheart/Lilia/wiki/Module-Structure)
 
-- [Faction](https://github.com/bleonheart/Lilia/wiki/Faction)
+- [Class Structure](https://github.com/bleonheart/Lilia/wiki/Class-Structure)
 
-# Module Hooks
+- [Faction Structure](https://github.com/bleonheart/Lilia/wiki/Faction-Structure)
 
-- [Skills](https://github.com/bleonheart/Lilia/wiki/Skills) -  [Location](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/roleplay/modules/skills)
+- [Item Structure](https://github.com/bleonheart/Lilia/wiki/Item-Structure)
+
+- [Language Structure](https://github.com/bleonheart/Lilia/wiki/Language-Structure)
 
 # Meta
 
@@ -66,14 +69,11 @@
 
 - [lia.util](https://github.com/bleonheart/Lilia/wiki/lia.util)
 
-# File Structure
+# Hooks
+## Framework Hooks
+- [Classes](https://github.com/bleonheart/Lilia/wiki/Classes)
 
-- [Module Structure](https://github.com/bleonheart/Lilia/wiki/Module-Structure)
+- [Faction](https://github.com/bleonheart/Lilia/wiki/Faction)
 
-- [Class Structure](https://github.com/bleonheart/Lilia/wiki/Class-Structure)
-
-- [Faction Structure](https://github.com/bleonheart/Lilia/wiki/Faction-Structure)
-
-- [Item Structure](https://github.com/bleonheart/Lilia/wiki/Item-Structure)
-
-- [Language Structure](https://github.com/bleonheart/Lilia/wiki/Language-Structure)
+## Module Hooks
+- [Skills](https://github.com/bleonheart/Lilia/wiki/Skills) -  [Location](https://github.com/bleonheart/Lilia/tree/2.0/lilia/modules/roleplay/modules/skills)
