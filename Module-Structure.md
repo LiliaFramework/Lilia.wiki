@@ -14,7 +14,7 @@ lia.util.include("sh_config.lua")
 lia.util.include("cl_module.lua")
 --------------------------------------------------------------------------------------------------------------------------
 ```
-[View source »](https://github.com/bleonheart/Lilia/blob/2.0/lilia/modules/roleplay/modules/skills/sh_module.lua)
+[View source »](https://github.com/Lilia-Framework/Lilia/blob/2.0/lilia/modules/roleplay/modules/skills/sh_module.lua)
 
 
 ## Module Configuration
@@ -29,4 +29,4 @@ lia.util.include("cl_module.lua")
 
 - **`lia.util.include("sh_config.lua")`**: Demonstrates an example of file inclusion. This line includes the 'sh_config.lua' file for this module.
 
-- **[Default Module List](https://github.com/bleonheart/Lilia/wiki/Module-List)**: This link directs you to the Module List.
+- **[Default Module List](https://github.com/Lilia-Framework/Lilia/wiki/Module-List)**: This link directs you to the Module List.
