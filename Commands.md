@@ -1,3 +1,49 @@
+# event
+
+**Privilege**: Default User Commands
+
+**Default UserGroup**: admin
+
+**Utility**: Broadcast an event globally
+
+# eventlocal
+
+**Privilege**: Default User Commands
+
+**Default UserGroup**: admin
+
+**Utility**: Broadcast an event locally
+# flip
+
+**Privilege**: Default User Commands
+
+**Default UserGroup**: user
+
+**Utility**: Flip a Coin
+
+# rolld
+
+**Privilege**: Default User Commands
+
+**Default UserGroup**: user
+
+**Utility**: Roll a Dice with multiple options
+
+# charsetjump
+
+**Privilege**: Set Character Jump
+
+**Default UserGroup**: admin
+
+**Utility**: Set Player's Jump Height
+
+# charsetspeed
+
+**Privilege**: Set Character Speed
+
+**Default UserGroup**: admin
+
+**Utility**: Set Player's Movement Speed
 
 
 # advertisement
