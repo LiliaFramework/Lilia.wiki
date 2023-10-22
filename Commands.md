@@ -199,12 +199,19 @@
 **Utility**: Change character's model
 
 
+# charaddmoney
+
+**Privilege**: Add Money
+
+**Default UserGroup**: SuperAdmin
+
+**Utility**: Adds character's in-game currency
 
 # charsetmoney
 
 **Privilege**: Change Money
 
-**Default UserGroup**: user
+**Default UserGroup**: SuperAdmin
 
 **Utility**: Set character's in-game currency
 
