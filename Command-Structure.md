@@ -2,7 +2,7 @@
 
 ```lua
 lia.command.add("charsetskin", {
-    -- This command is restricted to administrators only
+    -- This command is restricted to administrators only by default. CAMI can change this
     adminOnly = true,
 
     -- Specifies the required privilege for using this command
