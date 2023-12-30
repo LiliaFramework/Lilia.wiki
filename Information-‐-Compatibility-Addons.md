@@ -1,7 +1,7 @@
 #  MLogs
 
 - **Wiki Location:** https://github.com/Lilia-Framework/Lilia/wiki 
-- **Module Location:** Lilia-Framework/Lilia/lilia/modules/compatibility/mlogs 
+- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/mlogs
 - **Addon URL:** https://steamcommunity.com/sharedfiles/filedetails/?id=557962280
 
 #  ULX
