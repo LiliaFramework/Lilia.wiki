@@ -273,3 +273,6 @@
 - **Wiki:** *Work In Progress*
 - **Purpose:** Improves entity-tied performance.
 - [Entity Performance Improver Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/perfomance/submodules/entities)
+
+
+# Click Here To Access [Compatibility Modules](https://github.com/Lilia-Framework/Lilia/wiki/Information-%E2%80%90-Compatibility-Modules)
