@@ -1,7 +1,7 @@
 #  MLogs
 
 - **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/mlogs
-- **Addon URL:** https://steamcommunity.com/sharedfiles/filedetails/?id=557962280
+- **Addon URL:** https://www.gmodstore.com/market/view/mlogs-2-m4d-logs-the-ultimate-logger
 
 #  ULX
 
