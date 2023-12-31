@@ -1,1 +1,0 @@
-Also Check: [Compatibility Modules](https://github.com/Lilia-Framework/Lilia/wiki/Information-%E2%80%90-Compatibility-Modules)
