@@ -274,5 +274,6 @@
 - **Purpose:** Improves entity-tied performance.
 - [Entity Performance Improver Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/perfomance/submodules/entities)
 
+# Compatibility Modules
 
-# Click Here To Access [Compatibility Modules](https://github.com/Lilia-Framework/Lilia/wiki/Information-%E2%80%90-Compatibility-Modules)
+You can find our Compatibility Modules by clicking [here](https://github.com/Lilia-Framework/Lilia/wiki/Information-%E2%80%90-Compatibility-Modules)
