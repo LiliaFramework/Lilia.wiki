@@ -266,10 +266,10 @@
 
 - **Wiki:** *Work In Progress*
 - **Purpose:** Improves player-tied performance.
-- [Player Performance Improver Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/performance/submodules/entities)
+- [Player Performance Improver Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/perfomance/submodules/players)
 
 # Entity Performance Improver
 
 - **Wiki:** *Work In Progress*
 - **Purpose:** Improves entity-tied performance.
-- [Entity Performance Improver Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/performance/submodules/entities)
+- [Entity Performance Improver Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/perfomance/submodules/entities)
