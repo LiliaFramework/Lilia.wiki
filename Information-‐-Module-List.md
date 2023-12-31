@@ -1,275 +1,275 @@
 # Spawn Manager
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Spawn Manager Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/spawns)
-- **Purpose:** The Spawn Manager module is designed to organize and manage spawning and features associated.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Organizes and manages spawning and related features.
+- [Spawn Manager Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/spawns)
 
 # Faction Manager
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Faction Manager Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/teams)
-- **Purpose:** The Faction Manager module is designed to organize and manage in-game factions or teams.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Organizes and manages in-game factions or teams.
+- [Faction Manager Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/teams)
 
 # Improved Voice
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Improved Voice Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/voice/)
-- **Purpose:** The Improved Voice module adds customizable voice tones, as well as whitelistable props where you can talk through.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds customizable voice tones and whitelistable props for communication.
+- [Improved Voice Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/voice/)
 
 # Anti-Hacking
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Anti-Hacking Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/protection/submodules/antihacking)
-- **Purpose:** The Anti-Hacking module aims to provide robust protection against hacking attempts.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Provides robust protection against hacking attempts.
+- [Anti-Hacking Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/protection/submodules/antihacking)
 
 # Anti-Crasher
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Anti-Crasher Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/protection/submodules/antiplayerstuck)
-- **Purpose:** The Anti-Crasher module is dedicated to preventing crashes caused by specific player actions.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Dedicated to preventing crashes caused by specific player actions.
+- [Anti-Crasher Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/protection/submodules/antiplayerstuck)
 
 # GMOD Exploits
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [GMOD Exploits Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/protection/submodules/antiexploits/submodules/gmod)
-- **Purpose:** The GMOD Exploits module is developed to counteract known exploits present on Vanilla GMOD.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Counters known exploits present on Vanilla GMOD.
+- [GMOD Exploits Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/protection/submodules/antiexploits/submodules/gmod)
 
 # Character Exploits
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Character Exploits Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/protection/submodules/antiexploits/submodules/lilia)
-- **Purpose:** The Character Exploits module is developed to prevent exploits on Lilia.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Prevents exploits on Lilia.
+- [Character Exploits Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/protection/submodules/antiexploits/submodules/lilia)
 
 # Character Analysis
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Character Analysis Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/protection/submodules/antiexploits/submodules/characteranalysis)
-- **Purpose:** The Character Exploits module adds several features to control player's characters variables.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds features to control player's character variables.
+- [Character Analysis Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/protection/submodules/antiexploits/submodules/characteranalysis)
 
 # No Clip Manager
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [No Clip Manager Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/permissions/submodules/)
-- **Purpose:** The No Clip Manager module is designed to manage restrictions with No Clipping.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages restrictions with No Clipping.
+- [No Clip Manager Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/permissions/submodules/)
 
 # Physgun Manager
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Physgun Manager Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/permissions/submodules/)
-- **Purpose:** The Physgun Manager module is designed to manage restrictions with Physgun's actions.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages restrictions with Physgun's actions.
+- [Physgun Manager Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/permissions/submodules/)
 
 # Properties Manager
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Properties Manager Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/permissions/submodules/)
-- **Purpose:** The Properties module is designed to manage restrictions related to Properties.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages restrictions related to Properties.
+- [Properties Manager Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/permissions/submodules/)
 
 # Spawning Manager
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Spawning Manager Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/permissions/submodules/)
-- **Purpose:** The Spawning Manager module is designed to manage restrictions towards the spawning of entities.
+- **Wiki:** *Work In Progress*
+- [Spawning Manager Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/permissions/submodules/)
+- **Purpose:** Manages restrictions towards the spawning of entities.
 
 # Tool Gun Manager
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Tool Gun Manager Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/permissions/submodules/)
-- **Purpose:** The Tool Gun module is designed to manage restrictions towards the toolgun.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages restrictions towards the toolgun.
+- [Tool Gun Manager Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/permissions/submodules/)
 
 # Attributes
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Attributes Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/attributes)
-- **Purpose:** The Attributes module incorporates an attribute system with several utilities, like stamina and strength.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Incorporates an attribute system with utilities like stamina and strength.
+- [Attributes Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/attributes)
 
 # Bodygrouper
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Bodygrouper Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/bodygrouper)
-- **Purpose:** The Bodygrouper module adds a Bodygrouper Closet that allows the switch of bodygroups.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds a Bodygrouper Closet for switching bodygroups.
+- [Bodygrouper Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/bodygrouper)
 
 # Inventory
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Inventory Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/inventory)
-- **Purpose:** The Inventory module manages the character's inventories.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages character inventories.
+- [Inventory Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/inventory)
 
 # Storage
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Storage Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/inventory/submodules/storage)
-- **Purpose:** The Storage module manages the non player entities inventories.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages non-player entities' inventories.
+- [Storage Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/inventory/submodules/storage)
 
 # Permakill
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Permakill Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/permakill)
-- **Purpose:** The Permakill module manages permakilling (character banning).
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages permakilling (character banning).
+- [Permakill Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/permakill)
 
 # Recognition
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Recognition Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/recognition)
-- **Purpose:** The Recognition module adds a system where you can recognize other players to know their information.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds a system to recognize other players and know their information.
+- [Recognition Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/recognition)
 
 # Salary
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Salary Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/salary)
-- **Purpose:** The Salary module adds a passive salary that is given every X.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds a passive salary given at regular intervals.
+- [Salary Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/salary)
 
 # Vendor
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Vendor Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/vendor)
-- **Purpose:** The Vendor module adds a vendor who you can trade with.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds a vendor for player trading.
+- [Vendor Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/vendor)
 
-# Raiseweapons
+# Raise Weapons
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Raiseweapons Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/raiseweapons)
-- **Purpose:** The Raise Weapons module adds the option to holster your weapons.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds the option to holster weapons.
+- [Raise Weapons Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/raiseweapons)
 
 # Realistic Damage
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Realistic Damage Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/realisticdamage)
-- **Purpose:** The Realistic Damage module adds several tweaks to make damage more punishing.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds tweaks to make damage more punishing.
+- [Realistic Damage Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/characters/realisticdamage)
 
 # Chatbox
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Chatbox Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/chatbox)
-- **Purpose:** The Chatbox module manages the chatbox features.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages chatbox features.
+- [Chatbox Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/chatbox)
 
 # F1 Menu
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [F1 Menu Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/f1menu)
-- **Purpose:** The F1 Menu module manages the f1 menu features.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages F1 menu features.
+- [F1 Menu Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/f1menu)
 
 # Crash Screen
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Crash Screen Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/crashscreen)
-- **Purpose:** The Crash Screen module adds a crash screen that informs a player of a crash.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds a crash screen to inform players of a crash.
+- [Crash Screen Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/crashscreen)
 
 # HUD
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [HUD Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/hud)
-- **Purpose:** The HUD module manages the HUD elements.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages HUD elements.
+- [HUD Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/hud)
 
 # Interaction Menu
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Interaction Menu Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/interactionmenu)
-- **Purpose:** The Interaction Menu module adds an interaction menu that can be used to run several actions.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds an interaction menu for various actions.
+- [Interaction Menu Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/interactionmenu)
 
 # Main Menu
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Main Menu Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/mainmenu)
-- **Purpose:** The Main Menu module manages the main menu and associated systems.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages the main menu and associated systems.
+- [Main Menu Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/mainmenu)
 
 # Scoreboard
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Scoreboard Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/scoreboard)
-- **Purpose:** The Scoreboard module manages the scoreboard.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages the scoreboard.
+- [Scoreboard Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/scoreboard)
 
 # Weapon Selector
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Weapon Selector Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/weaponselector)
-- **Purpose:** The Weapon Selector module adds a weapon selection UI.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds a weapon selection UI.
+- [Weapon Selector Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/weaponselector)
 
 # Credits
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Credits Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/credits)
-- **Purpose:** The Credits module adds a credits tab that credits Lilia contributors.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds a credits tab to credit Lilia contributors.
+- [Credits Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/credits)
 
 # Character Selector
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Character Selector Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/mainmenu/submodules/charselect)
-- **Purpose:** The Character Selector manages all main menu derma.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages all main menu derma.
+- [Character Selector Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/frameworkui/mainmenu/submodules/charselect)
 
 # AFK Manager
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [AFK Manager Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/afkmanager)
-- **Purpose:** The AFK Manager manages AFK players and kicks them from the server (if the server is full) or from the character.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages AFK players and kicks them if necessary.
+- [AFK Manager Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/afkmanager)
 
 # Doors
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Doors Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/doors)
-- **Purpose:** The Doors module adds several features to doors, such as enabling and disabling, tying them to factions, and making them buyable.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds features to doors such as enabling/disabling, faction ties, and making them buyable.
+- [Doors Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/doors)
 
 # Logging
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Logging Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/logging)
-- **Purpose:** The Logging module adds logging features.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds logging features.
+- [Logging Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/logging)
 
 # Scroll Text
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Scroll Text Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/scrolltext)
-- **Purpose:** The Scroll Text module adds a simple scrolling text indicator.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds a simple scrolling text indicator.
+- [Scroll Text Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/scrolltext)
 
 # Third Person
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Third Person Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/thirdperson)
-- **Purpose:** The Third Person Module adds a Third Person view.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds a Third Person view.
+- [Third Person Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/thirdperson)
 
 # Typing
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Typing Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/typing)
-- **Purpose:** The Typing module adds a simple typing indicator.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Adds a simple typing indicator.
+- [Typing Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/typing)
 
 # Whitelist
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Whitelist Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/whitelist)
-- **Purpose:** The Whitelist module manages the whitelist and blacklist.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages the whitelist and blacklist.
+- [Whitelist Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/whitelist)
 
 # Ammo Save
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Ammo Save Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/ammosave)
-- **Purpose:** The Ammo Save module manages ammunition saving on characters.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages ammunition saving on characters.
+- [Ammo Save Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/ammosave)
 
 # Items Save
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Items Save Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/itemsave)
-- **Purpose:** The Items Save module manages item saving on the server.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Manages item saving on the server.
+- [Items Save Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/itemsave)
 
 # Weapon Generator
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Weapon Generator Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/wepgenerator)
-- **Purpose:** The Weapon Generator module generates all SWEPs as items.
+- **Wiki:** *Work In Progress*
+- **Purpose:** Generates all SWEPs as items.
+- [Weapon Generator Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/wepgenerator)
 
 # Workshop Downloader
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Workshop Downloader Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/workshopdownloader)
+- **Wiki:** *Work In Progress*
 - **Purpose:** Adds FastDL directly from Lilia.
+- [Workshop Downloader Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/utilities/workshopdownloader)
 
 # Player Performance Improver
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Player Performance Improver Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/performance/submodules/entities)
+- **Wiki:** *Work In Progress*
 - **Purpose:** Improves player-tied performance.
+- [Player Performance Improver Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/performance/submodules/entities)
 
 # Entity Performance Improver
 
-- **Wiki Location:** *Work In Progress*
-- **Module Location:** [Entity Performance Improver Module](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/performance/submodules/entities)
+- **Wiki:** *Work In Progress*
 - **Purpose:** Improves entity-tied performance.
+- [Entity Performance Improver Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/performance/submodules/entities)
