@@ -4,10 +4,10 @@ FACTION.name = "Minecrafters"
 FACTION.desc = "Surviving and crafting in the blocky world."
 FACTION.isDefault = false
 FACTION.color = Color(0, 255, 0)
-FACTION.models = {"minecraft_model_1.mdl", "minecraft_model_2.mdl"}
+FACTION.models = {"minecraft_model_1.mdl", "minecraft_model_2.mdl", "minecraft_model_3.mdl",}
 FACTION.weapons = {"stone_sword", "iron_pickaxe"}
 FACTION.pay = 50
-FACTION.payTimer = 3600 
+FACTION.payTimer = 3600
 FACTION_MINECRAFTER = FACTION.index
 ```
 [View source »](https://github.com/Lilia-Framework/Lilia/blob/main/lilia/modules/core/teams/libraries/server.lua#L48)
