@@ -3,6 +3,12 @@
 - **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/mlogs
 - **Addon URL:** https://www.gmodstore.com/market/view/mlogs-2-m4d-logs-the-ultimate-logger
 
+#  MLogs
+
+- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/mlogs
+- **Addon URL:** https://www.gmodstore.com/market/view/mlogs-2-m4d-logs-the-ultimate-logger
+
+
 #  ULX
 
 - **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/ulx 
