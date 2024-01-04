@@ -3,7 +3,7 @@
 - **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/mlogs
 - **Addon URL:** https://www.gmodstore.com/market/view/mlogs-2-m4d-logs-the-ultimate-logger
 
-#  Perfect Casino
+# PCasino
 
 - **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/pcasino
 - **Addon URL:** https://www.gmodstore.com/market/view/pcasino-the-perfect-casino-addon-roulette-blackjack-slots-prize-wheel
