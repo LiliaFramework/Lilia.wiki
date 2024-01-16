@@ -40,12 +40,6 @@
 - **Purpose:** Prevents exploits on Lilia.
 - [Character Exploits Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/protection/submodules/antiexploits/submodules/lilia)
 
-# Anti Family Share
-
-- **Wiki:** *Work In Progress*
-- **Purpose:** Prevents Family Share alting on Lilia.
-- [Anti Family Share Location](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/core/protection/submodules/antifamilysharing)
-
 # Character Analysis
 
 - **Wiki:** *Work In Progress*
