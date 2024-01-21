@@ -1,7 +1,6 @@
 ## Lilia Installation Tutorial
 
-Lilia is a versatile roleplaying framework for the Garry's Mod game. This tutorial will guide you through the process of installing Lilia for your Garry's Mod server.
-
+This tutorial will guide you through the process of installing Lilia for your Garry's Mod server.
 ## Prerequisites
 
 Before you begin, make sure you have the following:
@@ -18,7 +17,7 @@ If you haven't already, set up your Garry's Mod server and ensure it's running w
 ## Step 2: Downloading Lilia
 
 1. After downloading the ZIP file, visit the Lilia GitHub repository: [Lilia GitHub Repo](https://github.com/bleonheart/Lilia).
-2. Pick the branch you wish to use; we recommend 2.0.
+2. Pick the branch you wish to use; we recommend main.
 3. Click on the green "Code" button and select "Download ZIP."
 4. Save the ZIP file to a location on your computer.
 
@@ -36,9 +35,7 @@ If you haven't already, set up your Garry's Mod server and ensure it's running w
 ## Step 5: Configuring Lilia
 
 1. Before making any changes, consider making a backup of the default configuration.
-2. Edit this [configuration](https://github.com/bleonheart/Lilia-Skeleton/blob/main/skeleton/schema/sh_config.lua) to override any default values you wish.
-3. Copy the modified configuration to your schema folder.
-4. Include it in your sh_schema using the [following line](https://github.com/bleonheart/Lilia-Skeleton/blob/main/skeleton/schema/sh_schema.lua#L8C1-L9C1).
+2. Edit this [configuration](https://github.com/Lilia-Framework/Lilia-Skeleton/blob/main/skeleton/schema/config/shared.lua) to override any default values you wish.
 
 ## Step 6: Starting Lilia on Your Server
 
