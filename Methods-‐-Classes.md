@@ -2,10 +2,10 @@
 Whether or not a player can switch to this class.
 
 ### Parameters
-**client** - Client that wants to switch to this class
+- **client**: Client that wants to switch to this class
 
 ### Returns 
-**Bool** 
+- **Bool**: True if the player is allowed to switch to this class
 
 ### Functionality 
 Return true if the player is allowed to switch to this class
@@ -13,16 +13,18 @@ Return true if the player is allowed to switch to this class
 ### EXAMPLE USAGE
 ```lua
 function CLASS:onCanBe(client)
-    return client:IsAdmin() or client:getChar():hasFlags("Z") -- Only admins or people with the Z flag are allowed in this class!
+   -- Only admins or people with the Z flag are allowed in this class!
+   return client:IsAdmin() or client:getChar():hasFlags("Z") 
 end
 ```
-[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/gamemode/backend/libs/sh_class.lua#L37)
+[View source »](https://github.com/Lilia-Framework/Lilia/blob/b9842c1f947df8fb2357c533a4348030d26581c6/lilia/libraries/teams/shared.lua#L48)
 ***
+
 ## CLASS:onSpawn(client)
 Called when a character has spawned in this class.
 
 ### Parameters
-**client** - Player who has spawned in this class.
+- **client**: Player who has spawned in this class.
 
 ### Functionality 
 Allows you to run certain events on Spawn.
@@ -34,14 +36,14 @@ function CLASS:onSpawn(client)
     client:SetHealth(500) -- Subsequently sets your Health to 500
 end
 ```
-[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/gamemode/backend/core/sv_spawns.lua#L158)
+[View source »](https://github.com/Lilia-Framework/Lilia/blob/b9842c1f947df8fb2357c533a4348030d26581c6/lilia/modules/core/teams/libraries/server.lua#L156)
 ***
 
 ## CLASS:onSet(client)
 Called when a character has joined this class.
 
 ### Parameters
-**client** - Player who has joined this class.
+- **client**: Player who has joined this class.
 
 ### Functionality 
 Allows you to run certain events on Class Join.
@@ -49,17 +51,18 @@ Allows you to run certain events on Class Join.
 ### EXAMPLE USAGE
 ```lua
 function CLASS:onSet(client)
-    client:SetModel("models/police.mdl") -- Sets Model to "models/police.mdl" whenever the client joins the class
+-- Sets Model to "models/police.mdl" whenever the client joins the class
+    client:SetModel("models/police.mdl")
 end
 ```
-[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/gamemode/backend/core/hooks/sh_hooks.lua#L373)
+[View source »](https://github.com/Lilia-Framework/Lilia/blob/b9842c1f947df8fb2357c533a4348030d26581c6/lilia/modules/core/teams/libraries/server.lua#L6)
 ***
 
 ## CLASS:onLeave(client)
 Called when a character has left this class and has joined a different one.
 
 ### Parameters
-**client** - Player who has left the class.
+- **client**: Player who has left the class.
 
 ### Functionality 
 Allows you to run certain events on Class Leave.
@@ -72,5 +75,4 @@ function CLASS:onLeave(client)
     hook.Run("PlayerLoadout", client) -- Runs the PlayerLoadout Hook
 end
 ```
-[View source »](https://github.com/bleonheart/Lilia/blob/b06ee3ea18174334b78c14c26c9c1dd64d91b700/lilia/gamemode/backend/core/hooks/sh_hooks.lua#L377)
-***
+[View source »](https://github.com/Lilia-Framework/Lilia/blob/b9842c1f947df8fb2357c533a4348030d26581c6/lilia/modules/core/teams/libraries/server.lua#L7)
