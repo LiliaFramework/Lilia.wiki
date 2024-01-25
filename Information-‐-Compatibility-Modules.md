@@ -8,6 +8,11 @@
 - **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/pcasino
 - **Addon URL:** https://www.gmodstore.com/market/view/pcasino-the-perfect-casino-addon-roulette-blackjack-slots-prize-wheel
 
+# PlayX
+
+- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/playx
+- **Addon URL:** https://steamcommunity.com/sharedfiles/filedetails/?id=106516163
+
 # Prone Mod
 
 - **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/prone
