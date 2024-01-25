@@ -1,85 +1,84 @@
-#  MLogs
+## MLogs
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/mlogs
-- **Addon URL:** https://www.gmodstore.com/market/view/mlogs-2-m4d-logs-the-ultimate-logger
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/mlogs)
+- **Addon URL:** [Gmod Store](https://www.gmodstore.com/market/view/mlogs-2-m4d-logs-the-ultimate-logger)
 
-# PCasino
+## PCasino
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/pcasino
-- **Addon URL:** https://www.gmodstore.com/market/view/pcasino-the-perfect-casino-addon-roulette-blackjack-slots-prize-wheel
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/pcasino)
+- **Addon URL:** [Gmod Store](https://www.gmodstore.com/market/view/pcasino-the-perfect-casino-addon-roulette-blackjack-slots-prize-wheel)
 
-# PlayX
+## PlayX
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/playx
-- **Addon URL:** https://steamcommunity.com/sharedfiles/filedetails/?id=106516163
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/playx)
+- **Addon URL:** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=106516163)
 
-# Prone Mod
+## Prone Mod
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/prone
-- **Addon URL:** https://github.com/gspetrou/Prone-Mod
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/prone)
+- **Addon URL:** [GitHub](https://github.com/gspetrou/Prone-Mod)
 
-#  ULX
+## ULX
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/ulx 
-- **Addon URL:** https://steamcommunity.com/sharedfiles/filedetails/?id=557962280
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/ulx)
+- **Addon URL:** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=557962280)
 
-#  SAM
+## SAM
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/sam 
-- **Addon URL:** https://www.gmodstore.com/market/view/sam
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/sam)
+- **Addon URL:** [Gmod Store](https://www.gmodstore.com/market/view/sam)
 
-#  Serverguard
+## Serverguard
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/serverguard 
-- **Addon URL:** https://www.gmodstore.com/market/view/serverguard
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/serverguard)
+- **Addon URL:** [Gmod Store](https://www.gmodstore.com/market/view/serverguard)
 
-#  Advanced Dupe 2
+## Advanced Dupe 2
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/advdupe2 
-- **Addon URL:** https://steamcommunity.com/sharedfiles/filedetails/?id=773402917
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/advdupe2)
+- **Addon URL:** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=773402917)
 
-#  Advanced Dupe 1
+## Advanced Dupe 1
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/advdupe
-- **Addon URL:** https://steamcommunity.com/sharedfiles/filedetails/?id=163806212
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/advdupe)
+- **Addon URL:** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=163806212)
 
-#  PermaProps
+## PermaProps
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/permaprops 
-- **Addon URL:** https://steamcommunity.com/sharedfiles/filedetails/?id=220336312
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/permaprops)
+- **Addon URL:** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=220336312)
 
-#  PAC3
+## PAC3
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/pac 
-- **Addon URL:** https://steamcommunity.com/workshop/filedetails/?id=104691717
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/pac)
+- **Addon URL:** [Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=104691717)
 
-#  Simfphys Vehicles
+## Simfphys Vehicles
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/simfphys 
-- **Addon URL:** https://steamcommunity.com/sharedfiles/filedetails/?id=771487490
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/simfphys)
+- **Addon URL:** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=771487490)
 
-#  Sit Anywhere
+## Sit Anywhere
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/sitanywhere 
-- **Addon URL:** https://steamcommunity.com/sharedfiles/filedetails/?id=108176967
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/sitanywhere)
+- **Addon URL:** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=108176967)
 
-#  Stormfox 2
+## Stormfox 2
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/stormfox2 
-- **Addon URL:** https://steamcommunity.com/workshop/filedetails/?id=2447774443
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/stormfox2)
+- **Addon URL:** [Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=2447774443)
 
-# 3D Stream Radio
+## 3D Stream Radio
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/streamradios 
-- **Addon URL:** https://steamcommunity.com/sharedfiles/filedetails/?id=246756300
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/streamradios)
+- **Addon URL:** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=246756300)
 
-#  VCMod
+## VCMod
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/vcmod 
-- **Addon URL:** https://www.gmodstore.com/market/view/vcmod-main
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/vcmod)
+- **Addon URL:** [Gmod Store](https://www.gmodstore.com/market/view/vcmod-main)
 
-#  VJBase
+## VJBase
 
-- **Module Location:** https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/vjbase 
-- **Addon URL:** https://steamcommunity.com/workshop/filedetails/?id=131759821
-
+- **Module Location:** [GitHub](https://github.com/Lilia-Framework/Lilia/tree/main/lilia/modules/compatibility/vjbase)
+- **Addon URL:** [Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=131759821)
