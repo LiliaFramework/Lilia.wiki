@@ -1,13 +1,14 @@
 # Main Features
-- Improved Security
-- Extensive Customization out of the box
-- Permissions limited by UserGroups, using CAMI
-- Extensive Faction and Class System
-- Extensive Addon Compatibility List
-- Extreme Modularity - You can find most content modularily making it easy to edit
-- Loads of Free Content
-- Regular Updates
-- Regular Updates
+- Improved security.
+- Extensive customization out of the box.
+- Permissions limited by user groups, using CAMI.
+- Extensive faction and class system.
+- Extensive addon compatibility list.
+- Extreme modularity - You can find most content modularly, making it easy to edit.
+- Loads of free content.
+- Major method libraries that aim to ease coding sessions.
+- Friendly support.
+- Regular updates.
 
 # Improvements/Fixes Comparing Forked Framework
 - Fixed Vendor Crash Exploit that used Item Spawning Spam 
