@@ -1,14 +1,13 @@
 # Main Features
-- Feature A 
-- Feature A 
-- Feature A 
-- Feature A 
-- Feature A 
-- Feature A 
-- Feature A 
-- Feature A 
-- Feature A 
-- Feature A 
+- Improved Security
+- Extensive Customization out of the box
+- Permissions limited by UserGroups, using CAMI
+- Extensive Faction and Class System
+- Extensive Addon Compatibility List
+- Extreme Modularity - You can find most content modularily making it easy to edit
+- Loads of Free Content
+- Regular Updates
+- Regular Updates
 
 # Improvements/Fixes Comparing Forked Framework
 - Fixed Vendor Crash Exploit that used Item Spawning Spam 
